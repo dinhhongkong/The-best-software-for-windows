@@ -27,11 +27,14 @@ Danh sách phần mềm và công cụ giúp bạn tìm kiếm nhanh hơn, xử 
 
 ## 🎵 Nghe nhạc & hỗ trợ phát media
 
-| Phần mềm | Dùng để làm gì? |
-| --- | --- |
+<!--
 | [MusicBee](https://getmusicbee.com/) | Nghe nhạc và quản lý thư viện nhạc trên máy tính. |
 | [Harmonoid](https://harmonoid.com/) | Nghe nhạc với giao diện hiện đại, quản lý thư viện, danh sách phát và xem lời bài hát. |
 | [foobar2000](https://www.foobar2000.org/) | Nghe nhiều định dạng âm thanh, chỉnh thông tin bài hát và tùy biến giao diện, chức năng bằng thành phần mở rộng. |
+-->
+
+| Phần mềm | Dùng để làm gì? |
+| --- | --- |
 | [LAV Filters](https://github.com/Nevcairiel/LAVFilters) | Bộ giải mã âm thanh và video dành cho các trình phát tương thích DirectShow trên Windows. |
 
 > **Ghi chú:** Mục trước đây mang tên “K-Lite Codec Pack” được đổi thành “LAV Filters” để khớp với liên kết dự án.
